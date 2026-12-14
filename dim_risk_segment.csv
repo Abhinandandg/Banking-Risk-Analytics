@@ -1,0 +1,5 @@
+risk_segment,sort_order,definition
+Watch list,1,Risk weighting 4-5 AND debt >= 5x income
+Large exposure,2,"Risk weighting 4-5, debt < 5x income"
+Stretched borrower,3,"Debt >= 5x income, risk weighting 1-3"
+Standard,4,Neither flag

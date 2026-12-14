@@ -1,0 +1,4 @@
+income_band,sort_order
+Low (<100K),1
+Mid (100K-300K),2
+High (300K+),3

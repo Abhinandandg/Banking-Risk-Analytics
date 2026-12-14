@@ -1,0 +1,135 @@
+{
+  "clients": 3000,
+  "shared_ids": 59,
+  "total_lending": 4383966512.51,
+  "total_deposits": 3766335079.58,
+  "ldr": 1.163987382927935,
+  "median_income": 142313.47999999998,
+  "income_corr": 0.6799651433738414,
+  "risk_by_income": {
+    "Low (<100K)": {
+      "Low (1-2)": 0.9230769230769231,
+      "Medium (3)": 0.04771178188899708,
+      "High (4-5)": 0.029211295034079845
+    },
+    "Mid (100K-300K)": {
+      "Low (1-2)": 0.6947923533289387,
+      "Medium (3)": 0.16216216216216217,
+      "High (4-5)": 0.14304548450889915
+    },
+    "High (300K+)": {
+      "Low (1-2)": 0.12280701754385964,
+      "Medium (3)": 0.3618421052631579,
+      "High (4-5)": 0.5153508771929824
+    }
+  },
+  "band_counts": {
+    "Low (<100K)": 1027,
+    "Mid (100K-300K)": 1517,
+    "High (300K+)": 456
+  },
+  "dti": {
+    "Low (<100K)": {
+      "clients": 1027.0,
+      "median_debt_to_income": 5.96,
+      "stretched_share": 0.5647517039922103,
+      "high_risk_weight_share": 0.029211295034079845
+    },
+    "Mid (100K-300K)": {
+      "clients": 1517.0,
+      "median_debt_to_income": 2.99,
+      "stretched_share": 0.25379037574159524,
+      "high_risk_weight_share": 0.14304548450889915
+    },
+    "High (300K+)": {
+      "clients": 456.0,
+      "median_debt_to_income": 2.0,
+      "stretched_share": 0.05263157894736842,
+      "high_risk_weight_share": 0.5153508771929824
+    }
+  },
+  "segments": {
+    "Watch list": {
+      "clients": 114.0,
+      "median_income": 169306.135,
+      "median_debt_to_income": 7.425,
+      "bank_loans": 165561052.45,
+      "total_lending": 327205096.62,
+      "client_share": 0.038,
+      "bank_loan_share": 0.09331807478299613,
+      "lending_share": 0.0746367691647037
+    },
+    "Large exposure": {
+      "clients": 368.0,
+      "median_income": 338150.4,
+      "median_debt_to_income": 2.12,
+      "bank_loans": 263751749.59,
+      "total_lending": 717950945.53,
+      "client_share": 0.12266666666666666,
+      "bank_loan_share": 0.1486630166223354,
+      "lending_share": 0.16376743377972194
+    },
+    "Stretched borrower": {
+      "clients": 875.0,
+      "median_income": 79425.62,
+      "median_debt_to_income": 7.87,
+      "bank_loans": 703009126.14,
+      "total_lending": 1469628775.95,
+      "client_share": 0.2916666666666667,
+      "bank_loan_share": 0.39624934267722023,
+      "lending_share": 0.33522810262265834
+    },
+    "Standard": {
+      "clients": 1643.0,
+      "median_income": 155282.28,
+      "median_debt_to_income": 2.31,
+      "bank_loans": 641836538.28,
+      "total_lending": 1869181694.41,
+      "client_share": 0.5476666666666666,
+      "bank_loan_share": 0.36176956591744835,
+      "lending_share": 0.426367694432916
+    }
+  },
+  "relationship": {
+    "total_lending": {
+      "Commercial": 0.1668,
+      "Institutional": 0.1625,
+      "Private Bank": 0.4539,
+      "Retail": 0.2168
+    },
+    "total_deposits": {
+      "Commercial": 0.1655,
+      "Institutional": 0.1634,
+      "Private Bank": 0.4582,
+      "Retail": 0.2129
+    },
+    "client_key": {
+      "Commercial": 0.1643,
+      "Institutional": 0.165,
+      "Private Bank": 0.4507,
+      "Retail": 0.22
+    }
+  },
+  "loyalty": {
+    "Estimated Income": {
+      "Jade": 1.015,
+      "Silver": 1.031,
+      "Gold": 0.989,
+      "Platinum": 0.964
+    },
+    "total_lending": {
+      "Jade": 1.028,
+      "Silver": 1.008,
+      "Gold": 0.999,
+      "Platinum": 0.965
+    },
+    "total_deposits": {
+      "Jade": 1.049,
+      "Silver": 1.005,
+      "Gold": 1.01,
+      "Platinum": 0.936
+    }
+  },
+  "stretched": 989,
+  "high_risk": 482
+}
